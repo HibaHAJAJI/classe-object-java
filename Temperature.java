@@ -8,7 +8,7 @@ public class Temperature {
     }
     public void display(){
 
-        System.out.println("total salary is :"+toFahrenheit());
+        System.out.println("temperature est :"+toFahrenheit());
     }
     public static void main(String[]args){
         Temperature temp=new Temperature(34);
